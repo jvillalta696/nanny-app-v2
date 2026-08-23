@@ -1,17 +1,19 @@
 {
   "expo": {
-    "name": "nanny-app-v2",
-    "slug": "nanny-app-v2",
+    "name": "NannyApp Panama",
+    "slug": "nanny-app-panama",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.fcsconsultores.nannyapp"
     },
     "android": {
+      "package": "com.fcsconsultores.nannyapp",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#0EA5A4",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -19,7 +21,11 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "shortName": "NannyApp",
+      "themeColor": "#0EA5A4",
+      "backgroundColor": "#F8F8F8"
     }
   }
 }

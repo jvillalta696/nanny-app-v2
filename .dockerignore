@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.expo/
+.git/
+screenshots/
+openspec/
+*.md
+.claude/
+.agents/
